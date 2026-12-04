@@ -4,13 +4,6 @@ import (
 	"strings"
 )
 
-func min(a, b int) int {
-	if a < b {
-		return a
-	}
-	return b
-}
-
 func Part1(input string) int {
 	lines := strings.Split(strings.TrimSpace(input), "\n")
 
